@@ -73748,7 +73748,7 @@
         },
         {
           "type": "consulting",
-          "url": "https://feross.org/support"
+          "url": "https://feross.org/support" 
         }
       ],
       "license": "MIT"
